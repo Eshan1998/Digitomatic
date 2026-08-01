@@ -1,0 +1,6 @@
+{
+  "name": "Digitomatic - Video Production Studio",
+  "description": "Modern editorial website and content management panel for Digitomatic video production studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
